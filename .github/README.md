@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/signature-v4-multi-region`](https://www.npmjs.com/package/@aws-sdk/signature-v4-multi-region/v/3.996.54).
+[`@aws-sdk/signature-v4-multi-region`](https://www.npmjs.com/package/@aws-sdk/signature-v4-multi-region/v/3.996.55).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/signature-v4-multi-region - [https://cloud-sdk-builds.github.io/?sdk=signature-v4-multi-region](https://cloud-sdk-builds.github.io/?sdk=signature-v4-multi-region)
-- @aws-sdk/signature-v4-multi-region v3.996.54 - [https://cloud-sdk-builds.github.io/?sdk=signature-v4-multi-region&version=3.996.54](https://cloud-sdk-builds.github.io/?sdk=signature-v4-multi-region&version=3.996.54)
+- @aws-sdk/signature-v4-multi-region v3.996.55 - [https://cloud-sdk-builds.github.io/?sdk=signature-v4-multi-region&version=3.996.55](https://cloud-sdk-builds.github.io/?sdk=signature-v4-multi-region&version=3.996.55)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/signature-v4-multi-region@3.996.54/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/signature-v4-multi-region@3.996.55/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-FON8jjcKpwzpK9ErVMRIHVpgYzXWvt71uzlEP/txy++S9y3Oz3+9nkC1kw6sgE5h
+sha384-Yd+uKHzgV6vZHEthdnSl2lMX3kzZiVGK0hcXoWS3IcRS/kju8br6s4qdfUgU4ylS
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/signature-v4-multi-region": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/signature-v4-multi-region@3.996.54/index.min.mjs"
+            "@aws-sdk/signature-v4-multi-region": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/signature-v4-multi-region@3.996.55/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/signature-v4-multi-region@3.996.54/index.min.mjs": "sha384-FON8jjcKpwzpK9ErVMRIHVpgYzXWvt71uzlEP/txy++S9y3Oz3+9nkC1kw6sgE5h"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/signature-v4-multi-region@3.996.55/index.min.mjs": "sha384-Yd+uKHzgV6vZHEthdnSl2lMX3kzZiVGK0hcXoWS3IcRS/kju8br6s4qdfUgU4ylS"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/signature-v4-multi-region": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/signature-v4-multi-region@3.996.54/index.min.mjs"
+                        "@aws-sdk/signature-v4-multi-region": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/signature-v4-multi-region@3.996.55/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/signature-v4-multi-region@3.996.54/index.min.mjs": "sha384-FON8jjcKpwzpK9ErVMRIHVpgYzXWvt71uzlEP/txy++S9y3Oz3+9nkC1kw6sgE5h"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/signature-v4-multi-region@3.996.55/index.min.mjs": "sha384-Yd+uKHzgV6vZHEthdnSl2lMX3kzZiVGK0hcXoWS3IcRS/kju8br6s4qdfUgU4ylS"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.996.54`)
+* Always pin to a specific version (`@3.996.55`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/signature-v4-multi-region/blob/refs/tags/3.996.54/LICENSE
+https://github.com/cloud-sdk-builds/signature-v4-multi-region/blob/refs/tags/3.996.55/LICENSE
 ```
 
 ---
